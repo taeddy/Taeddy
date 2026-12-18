@@ -35,7 +35,7 @@ I'm currently working on projects centered on the following ✨
 ## 🤖 Toy Projects
 |Project|Summary|Tech Stack|Period|
 |:---:|:---:|:---:|:---:|
-|[Paste as File for Paseo](https://github.com/taeddy/paseo-paste-as-file)|Paseo plugin that attaches clipboard text to the chat composer as a .txt file (⌘⇧V)|TypeScript|2026.12|
+|[Paste as File for Paseo](https://github.com/taeddy/paseo-paste-as-file)|Paseo plugin that attaches clipboard text to the chat composer as a .txt file |TypeScript|2026.12|
 |[Paseo Session Files](https://github.com/taeddy/paseo-session-files)|Paseo plugin that lists the files an agent session created or modified, with live previews|TypeScript|2026.10|
 |[Coding Test Solutions](https://github.com/taeddy/codingTest)|Solutions to problems from various coding test sites<br>(Solved.ac, Codeforces, AtCoder, Programmers)|Python, SQL|2025.06~2025.08|
 |[Web Page Building](https://github.com/taeddy/htmlProjects)|Hands-on practice building web pages|HTML5, CSS, JavaScript|2025.05~2025.06|
